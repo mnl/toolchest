@@ -1,4 +1,4 @@
-FROM docker.io/alpine:3.23
+FROM docker.io/alpine:3.25
 
 RUN : Add tools from Alpine \
 		&& \
