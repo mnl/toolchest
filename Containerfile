@@ -1,51 +1,51 @@
-FROM docker.io/alpine:3.23
+FROM docker.io/alpine:3.25
 
 RUN : Add tools from Alpine \
 		&& \
 	apk --no-cache add \
-	age=~1.2 \
+	age=~1.4 \
 	bash-completion=~2 \
 	bash=~5.3 \
-	bat=~0.26 \
+	bat=~0.27 \
 	btop=~1.4 \
 	choose=~1.3 \
-	coreutils=~9.8 \
-	cosign=~2 \
-	crane=~0.20 \
+	coreutils=~9.11 \
+	cosign=~3 \
+	crane=~0.22 \
 	curl=~8 \
-	delta=~0.18 \
+	delta=~0.23 \
 	doggo=~1.1 \
 	dust=~1.2 \
 	eza=~0.23 \
 	fd=~10 \
-	fx=~39 \
-	fzf=~0.67 \
+	fx=~40 \
+	fzf=~0.75 \
 	gawk=~5.3 \
-	gping=~1.20 \
-	grype=~0.104 \
+	gping=~1.21 \
+	grype=~0.122 \
 	helm=~3.19 \
-	hyperfine=~1.20 \
+	hyperfine=~2.0 \
 	jq=~1.8 \
-	just=~1.43 \
-	k9s=~0.50 \
-	kubectl=~1.34 \
-	kubectx=~0.9 \
-	kustomize=~5.7 \
+	just=~1.59 \
+	k9s=~0.51 \
+	kubectl=~1.37 \
+	kubectx=~0.11 \
+	kustomize=~5.8 \
 	moreutils=~0.70 \
 	procs=~0.14 \
-	pv=~1.10 \
-	rclone=~1.72 \
-	ripgrep=~15 \
+	pv=~1.12 \
+	rclone=~1.76 \
+	ripgrep=~16 \
 	sd=~1 \
 	sed=~4 \
 	shellcheck=~0.11 \
-	shfmt=~3.11 \
-	sops=~3.11 \
-	syft=~1.38 \
-	uv=~0.10 \
-	xh=~0.24 \
+	shfmt=~3.14 \
+	sops=~3.12 \
+	syft=~1.57 \
+	uv=~0.13 \
+	xh=~0.25 \
 	xsv=~0.13 \
-	yq=~4.49 \
+	yq=~4.54 \
 	;
 
 # Add dive
